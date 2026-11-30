@@ -37,7 +37,7 @@ if nargin == 4
     generator.visMode = visMode;
 end
 
-%call the calcDose funktion
+%call the calcDose function
 stf = generator.generate(ct,cst);
 
 end
